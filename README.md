@@ -26,6 +26,7 @@ A simple, command-line interface (CLI) application built with Python to track da
 ├── expense_tracker.py   # Main application script
 ├── expenses.txt         # Auto-generated file to store data
 └── README.md            # Project documentation
+```
 
 ## 👨‍💻 Author
 
